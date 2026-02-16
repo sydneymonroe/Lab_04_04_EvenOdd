@@ -4,6 +4,13 @@ public class Main
 {
     public static void main(String[] args)
     {
-        
+        int luckyNum = 7;
+        int evenOdd = 0;
+
+        evenOdd = luckyNum % 2;
+
+        System.out.println("The number is " + luckyNum);
+        System.out.println("The modulo is " + evenOdd);
+        System.out.println("..." + luckyNum + " is odd...");
     }
 }
